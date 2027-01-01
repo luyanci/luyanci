@@ -36,10 +36,10 @@
 🎮 Steam playtime leaderboard
 ```text
 🎮 PC Building Simulator            🕘 61 hrs 3 mins
-🎮 Hacknet                          🕘 54 hrs 43 mins
-🎮 Amairo Chocolate 3               🕘 35 hrs 25 mins
+🎮 Hacknet                          🕘 55 hrs 28 mins
+🎮 Amairo Chocolate 3               🕘 35 hrs 43 mins
 🎮 Senren＊Banka                    🕘 32 hrs 33 mins
-🎮 Amairo Chocolate                 🕘 28 hrs 8 mins
+🎮 Amairo Chocolate                 🕘 28 hrs 31 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
